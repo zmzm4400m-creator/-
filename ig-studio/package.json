@@ -1,0 +1,19 @@
+{
+  "name": "ig-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "IG Studio — لوحة إنشاء وإدارة حسابات إنستقرام مع شاشة إعدادات للمفاتيح",
+  "scripts": {
+    "start": "node server/index.mjs",
+    "dev": "node server/index.mjs",
+    "build:web": "npm --prefix web install && npm --prefix web run build",
+    "setup": "npm install && npm --prefix web install && npm --prefix web run build && npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.49.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
